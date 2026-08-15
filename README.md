@@ -12,3 +12,6 @@ Artefato: EXERC_03 (Está no repositória)
 
 Programa no Flowgorith -  Objetivo: Inserir dois valores e mostrar qual é o maior valor.
 Artefato: EXERC_04 (Está no repositória)
+
+Programa no Flowgorith -  Objetivo: Inserir dois valores e mostrar qual é o maior valor. Não é permitido dois valores iguais.
+Artefato: EXERC_05 (Está no repositória)
