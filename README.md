@@ -1,4 +1,3 @@
-Markdown
 # Inteligências Artificiais Generativas Aplicada à Programação — ChatGPT
 
 Repositório dedicado aos exercícios, experimentos de engenharia de prompts e aplicações práticas desenvolvidas durante o curso de aperfeiçoamento profissional **Inteligências Artificiais Generativas Aplicada à Programação - ChatGPT** (48h) no **SENAI-SP (Unidade Mauá)**.
